@@ -1,3 +1,33 @@
+## autoware_internal_msgs (jazzy) - 1.17.0-1
+
+The packages in the `autoware_internal_msgs` repository were released into the `jazzy` distro by running `/usr/bin/bloom-release --rosdistro jazzy --track jazzy autoware_internal_msgs` on `Mon, 14 Dec 2026 06:54:33 -0000`
+
+These packages were released:
+- `autoware_internal_control_msgs`
+- `autoware_internal_debug_msgs`
+- `autoware_internal_localization_msgs`
+- `autoware_internal_metric_msgs`
+- `autoware_internal_msgs`
+- `autoware_internal_perception_msgs`
+- `autoware_internal_planning_msgs`
+
+Version of package(s) in repository `autoware_internal_msgs`:
+
+- upstream repository: https://github.com/autowarefoundation/autoware_internal_msgs.git
+- release repository: https://github.com/ros2-gbp/autoware_internal_msgs-release.git
+- rosdistro version: `1.16.0-1`
+- old version: `1.16.0-1`
+- new version: `1.17.0-1`
+
+Versions of tools used:
+
+- bloom version: `0.14.4`
+- catkin_pkg version: `1.1.1`
+- rosdep version: `0.27.0`
+- rosdistro version: `1.1.0`
+- vcstools version: `0.1.42`
+
+
 ## autoware_internal_msgs (humble) - 1.17.0-1
 
 The packages in the `autoware_internal_msgs` repository were released into the `humble` distro by running `/usr/bin/bloom-release --rosdistro humble --track humble autoware_internal_msgs` on `Mon, 14 Dec 2026 06:46:23 -0000`
